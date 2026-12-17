@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f4f0e8;
+  background: #090a0b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+.page {
+  min-height: 100vh;
+  padding: 64px max(6vw, 22px) 28px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(72, 62, 112, .22), transparent 42%),
+    #090a0b;
+}
+.page-header { text-align: center; margin: 0 auto 48px; }
+.eyebrow {
+  color: #c8b77b;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin: 0 0 13px;
+}
+h1 {
+  font: 800 clamp(32px, 5vw, 52px)/1.12 'Playfair Display', serif;
+  margin: 0;
+  color: #f6f1e8;
+}
+h1 span { color: #d2b66e; }
+.intro { color: #aaa6a0; font-size: 14px; margin: 15px 0 0; }
+
+.card-grid {
+  width: min(100%, 1100px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 42px;
+}
+.card-frame {
+  padding: 2px;
+  border-radius: 3px;
+  background: linear-gradient(140deg, #d7c477 0%, #81794c 45%, #c48a61 100%);
+  box-shadow: 0 12px 30px rgba(0,0,0,.28);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.card-frame:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px rgba(196, 165, 93, .14);
+}
+.card {
+  min-height: 290px;
+  height: 100%;
+  padding: 25px 20px 24px;
+  background: #101113;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card-number {
+  align-self: flex-start;
+  color: #8f8a7d;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-bottom: 13px;
+}
+.card img {
+  width: 132px;
+  height: 118px;
+  object-fit: cover;
+  border-radius: 2px;
+  filter: saturate(.86);
+}
+.card h2 {
+  font: 700 17px 'Playfair Display', serif;
+  color: #d7c58d;
+  margin: 18px 0 8px;
+}
+.card p {
+  color: #aaa5a0;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 220px;
+}
+footer {
+  width: min(100%, 1100px);
+  margin: 65px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid #292822;
+  display: flex;
+  justify-content: space-between;
+  color: #77766e;
+  font-size: 9px;
+  letter-spacing: 1.6px;
+}
+
+@media (max-width: 800px) {
+  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+}
+@media (max-width: 520px) {
+  .page { padding: 42px 18px 24px; }
+  .page-header { margin-bottom: 32px; }
+  .card-grid { grid-template-columns: 1fr; gap: 20px; max-width: 340px; }
+  .card { min-height: 270px; }
+  footer { margin-top: 40px; font-size: 8px; }
+}
