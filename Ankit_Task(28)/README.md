@@ -1,30 +1,19 @@
-# Ankit_Task(27) — React Router DOM
+# Task 28 — React Context API Shoe Store
 
-A responsive multi-page React application demonstrating navigation with `react-router-dom`.
+A React shoe store using Context API to share shopping-cart state across the store, cart summary and payment page.
 
-## Routes
-- `/dashboard` — journal dashboard with profile, popular posts, featured story and latest posts.
-- `/home` — home/intro page.
-- `/login` — login form with basic client-side validation and demo navigation.
-- `/signup` — registration form with basic client-side validation and demo navigation.
-- `/` — redirects to `/dashboard`.
-- Unknown paths redirect to `/dashboard`.
+## Features
+- Add shoes to cart and increase/decrease quantities.
+- Remove products and calculate the total dynamically.
+- Context API manages shared cart state.
+- Proceed to a payment page and return to shopping without losing cart contents.
+- Demo checkout form (no real payment processing).
 
-## Technologies
-- React 18
-- React Router DOM 6
-- Vite
-- CSS
+## Run
+```bash
+npm install
+npm run dev
+```
+Open the local URL printed by Vite, usually http://localhost:5173.
 
-## Run locally
-1. Install Node.js.
-2. Extract this ZIP and open the folder in VS Code.
-3. Open a terminal in the project folder.
-4. Run `npm install`.
-5. Run `npm run dev`.
-6. Open the localhost address displayed in the terminal.
-
-## Build
-Run `npm run build` to create a production build in the `dist` folder.
-
-Note: Login and signup are front-end demonstrations only. No backend or real account storage is configured. Google Fonts and Unsplash images require an internet connection.
+**Safety:** The payment form is for demonstration only. It does not connect to a payment gateway. Do not enter real card details.
