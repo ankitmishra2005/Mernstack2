@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import React, { useState, useEffect, useMemo } from "react";
 import {
   START_BOARD, cloneBoard, legalMovesForPiece, allLegalMoves, applyMove,
   inCheck, squareName, moveNotation
@@ -9,7 +9,7 @@ const initialRights=()=>({w:{K:true,Q:true},b:{K:true,Q:true}});
 const fmt=s=>`${Math.floor(s/60).toString().padStart(2,'0')}:${(s%60).toString().padStart(2,'0')}`;
 
 export default function App(){
-  const [board,setBoard]=useState(START_BOARD);
+  const [board,setBoard]=useState(() => START_BOARD());
   const [turn,setTurn]=useState('w');
   const [rights,setRights]=useState(initialRights);
   const [enPassant,setEnPassant]=useState(null);
