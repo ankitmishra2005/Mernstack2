@@ -1,42 +1,40 @@
-# Task 32 — Identifying APIs for a To-Do List App with Express.js
+# Ankit Mishra — Task 32
 
-## Assignment scope
-This task is about **planning RESTful APIs**, not implementing the complete To-Do application. The API plan is documented in `docs/API-PLAN.md`.
+## Identifying REST APIs for a To-Do List App with Express.js
 
-A small React page is included so the plan can be viewed in a browser. The Express server is a minimal startup scaffold only; it does not implement the To-Do CRUD endpoints yet.
+This folder contains the API planning document for Task 32.
 
-## API plan summary
+### Files
+- `Task32_Todo_API_Documentation.docx` — editable documentation that can be uploaded to Google Docs.
+- `README.md` — project and submission overview.
 
-| Operation | Method | Endpoint |
+### What the documentation covers
+- Proposed task data model.
+- API base URL and JSON conventions.
+- Endpoint URLs and HTTP methods.
+- Request body formats and example responses.
+- Reasoning behind each endpoint.
+- HTTP status codes and validation errors.
+- CRUD mapping.
+- Potential implementation challenges and design assumptions.
+
+### Proposed API summary
+
+| Method | Endpoint | Purpose |
 |---|---|---|
-| Get all tasks | GET | `/api/tasks` |
-| Get one task | GET | `/api/tasks/:id` |
-| Create task | POST | `/api/tasks` |
-| Update task | PUT | `/api/tasks/:id` |
-| Partially update task | PATCH | `/api/tasks/:id` |
-| Delete task | DELETE | `/api/tasks/:id` |
+| GET | `/api/tasks` | Get all tasks; optional search/filter query parameters |
+| GET | `/api/tasks/:id` | Get one task |
+| POST | `/api/tasks` | Create a task |
+| PATCH | `/api/tasks/:id` | Update task fields |
+| PATCH | `/api/tasks/:id/status` | Update completion status |
+| DELETE | `/api/tasks/:id` | Delete a task |
 
-## Run the React API-plan viewer
-1. Open this folder in VS Code.
-2. Open a terminal in the project root.
-3. Run `npm install --prefix client`.
-4. Run `npm run dev --prefix client`.
-5. Open the Vite URL shown in the terminal (normally `http://localhost:5173`).
+### Google Docs submission
+1. Open Google Drive.
+2. Select **New → File upload** and upload `Task32_Todo_API_Documentation.docx`.
+3. Open the uploaded document with Google Docs.
+4. Review the content and make any changes required by your instructor.
+5. If the portal specifically requires a Google Docs link, use **Share** in Google Docs and copy the appropriate sharing link.
 
-## Run the Express scaffold (optional)
-Open another terminal and run:
-
-```bash
-npm install --prefix server
-npm run dev --prefix server
-```
-
-The scaffold responds to `GET http://localhost:3000/health` with a simple server status. The To-Do endpoints are intentionally only planned in the assignment document.
-
-## Important file roles
-- `client/src/main.jsx` — React entry point; imports `App.jsx` and `style.css`.
-- `client/src/App.jsx` — React UI that displays the API plan.
-- `server/app.js` — creates and configures the Express application.
-- `server/server.js` — starts the HTTP server and listens on the configured port.
-
-The frontend entry point and Express app are separate files because they run in different environments. Do not rename one to the other.
+### Important
+Task 32 is an API identification and planning assignment. It does not require a running application or Vercel deployment according to the supplied submission guidelines. The endpoints in the document are proposed designs, not claims that a backend has been deployed.
