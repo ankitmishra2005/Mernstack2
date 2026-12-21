@@ -1,0 +1,11 @@
+{
+  "name": "ankit-task-31-node-web-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple multi-route web server using Node.js HTTP module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
